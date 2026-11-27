@@ -2,7 +2,7 @@
 # Blood-red responsive tree banner, themed prompt with live local IP (VPN-aware),
 # S Y S T E M  S T A T U S, hack cheat sheet and tribute commands.
 #
-# Imported verbatim from the original ~/.zshrc written by Farbod — only the
+# Imported verbatim from the original ~/.zshrc written by the account owner — only the
 # surrounding rc plumbing moved into zsh/config/*.zsh modules.
 #
 # Toggles (before this block or in ~/.zshenv):

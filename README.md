@@ -6,9 +6,9 @@
 [![Shell](https://img.shields.io/badge/shell-zsh%205.x-red.svg)](#requirements)
 [![ShellCheck](https://img.shields.io/badge/lint-shellcheck-2088ff.svg)](#tested-on)
 
-**The XXXTENTACION zsh toolkit for Kali** — Farbod's original `~/.zshrc` (the blood-red responsive tree, the themed prompt with the live VPN-aware IP, `S Y S T E M  S T A T U S`, the hack cheat sheet) turned into a modular, tested, CI-checked toolkit with sysadmin scripts and a one-command installer.
+**The XXXTENTACION zsh toolkit for Kali** — the original personal `~/.zshrc` (the blood-red responsive tree, the themed prompt with the live VPN-aware IP, `S Y S T E M  S T A T U S`, the hack cheat sheet) turned into a modular, tested, CI-checked toolkit with sysadmin scripts and a one-command installer.
 
-> 🇮🇷 توضیحات فارسی: [README-fa.md](README-fa.md)
+> <img src="assets/shir-o-khorshid.svg" width="28" alt="Shir-o-Khorshid" valign="middle"> توضیحات فارسی: [README-fa.md](README-fa.md)
 
 <p align="center"><img src="docs/screenshots/xxx-cmds.png" alt="xxxtentacion theme — tree, tribute and cheat sheet" width="720"></p>
 
@@ -131,4 +131,4 @@ kali-zsh-toolkit/
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Author: Farbod ([@pixel24-0](https://github.com/pixel24-0)).
+MIT — see [LICENSE](LICENSE). Project: **Kali Zsh Toolkit**.

@@ -1,5 +1,5 @@
 # 40-keybindings.zsh — comfortable editing keys (emacs mode is the default)
-# Merged: Farbod's original Kali keybindings + the toolkit additions.
+# Merged: The original Kali keybindings + the toolkit additions.
 
 bindkey -e                                       # emacs key bindings
 bindkey ' ' magic-space                          # do history expansion on space

@@ -1,5 +1,5 @@
 # 50-completions.zsh — cached compinit + completion styling
-# Merged: Farbod's original Kali zstyles + the toolkit additions.
+# Merged: The original Kali zstyles + the toolkit additions.
 
 autoload -Uz compinit
 

@@ -1,5 +1,5 @@
 # 90-plugins.zsh — optional plugins, loaded when they exist on the system
-# (from Farbod's original zshrc: autosuggestions, command-not-found,
+# (from the original personal zshrc: autosuggestions, command-not-found,
 # dircolors fix and the man-page colour scheme)
 
 # enable auto-suggestions based on the history

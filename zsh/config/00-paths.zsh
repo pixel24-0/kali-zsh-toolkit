@@ -35,7 +35,7 @@ fi
 export ZK_CACHE="${XDG_CACHE_HOME:-$HOME/.cache}/kali-zsh-toolkit"
 mkdir -p -- "$ZK_CACHE"
 
-# --- stock Kali rc plumbing (from Farbod's original zshrc) -------------------
+# --- stock Kali rc plumbing (from the original personal zshrc) -------------------
 # chroot indicator used by the prompt
 if [[ -z "${debian_chroot:-}" && -r /etc/debian_chroot ]]; then
   debian_chroot="$(cat /etc/debian_chroot)"

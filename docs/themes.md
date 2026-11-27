@@ -11,7 +11,7 @@ list-themes              # see what's installed, active one marked
 
 ## xxxtentacion — the flagship
 
-Farbod's original theme, imported verbatim into the toolkit. Blood-red responsive tree banner (three sizes, picked from the terminal dimensions), the stock-Kali prompt repainted bold and blood-red, a **live VPN-aware IP segment** (`xip` toggles it), `st` for the system status, `xxx` for the tribute + hack cheat sheet + a random lyric, and matching syntax-highlight colours. `Ctrl+L` / `clear` re-renders the tree.
+The account owner's original theme, imported verbatim into the toolkit. Blood-red responsive tree banner (three sizes, picked from the terminal dimensions), the stock-Kali prompt repainted bold and blood-red, a **live VPN-aware IP segment** (`xip` toggles it), `st` for the system status, `xxx` for the tribute + hack cheat sheet + a random lyric, and matching syntax-highlight colours. `Ctrl+L` / `clear` re-renders the tree.
 
 ```text
 ┌──(farbod㉿kali)-[~/projects/kali-lab]─[tun0:10.8.0.2]
