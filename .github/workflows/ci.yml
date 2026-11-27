@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tests:
+    name: syntax + shellcheck + functional (zsh ${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-22.04, ubuntu-24.04]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install zsh, shellcheck and git
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq zsh shellcheck git
+
+      - name: Run test suite
+        run: tests/run_tests.sh
+
+      - name: Smoke-test install (real run, sandbox HOME)
+        run: |
+          mkdir -p /tmp/smokehome
+          HOME=/tmp/smokehome ./install.sh --profile full --theme kali-default --yes
+          HOME=/tmp/smokehome zsh -f -c 'source /tmp/smokehome/.zshrc; echo "theme=$ZSH_THEME"; mkcd /tmp/smoke/x/y && echo mkcd-ok'
+          HOME=/tmp/smokehome ./uninstall.sh --yes
+
+      - name: Smoke-test sysinfo + cleanup (dry-run)
+        run: |
+          ./scripts/sysinfo.sh --no-color | head -20
+          ./scripts/cleanup.sh --no-color | head -20

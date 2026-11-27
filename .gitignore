@@ -1,0 +1,13 @@
+# compiled / generated
+*.zwc
+.zcompdump*
+zsh/config/.zcompdump*
+
+# test artifacts
+tests/tmp/
+/tmp/
+
+# editors
+*.swp
+.idea/
+.vscode/
