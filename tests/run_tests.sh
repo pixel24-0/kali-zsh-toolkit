@@ -89,11 +89,12 @@ EOF
       case "$out" in *"${t}_ok"*) ok "zsh $t" ;; *) bad "zsh $t" ;; esac
     done
 
-    # git segment inside a real repository
+    # git segment inside a real repository (identity: runners have none)
     out="$(HOME="$SANDBOX/home" TERM=xterm timeout 20 "$ZSH_BIN" -f -c '
       source ~/.zshrc
       mkdir -p "$HOME/repo" && cd "$HOME/repo"
-      git init -q . && git commit -q --allow-empty -m init 2>/dev/null
+      git -c user.name=t -c user.email=t@t init -q .
+      git -c user.name=t -c user.email=t@t commit -q --allow-empty -m init
       seg="$(zk_git_info)"
       [[ "$seg" == *main* || "$seg" == *master* ]] && echo gitinfo_ok
       touch dirty.txt

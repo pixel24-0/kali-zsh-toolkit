@@ -14,8 +14,8 @@ mkcd() {
 up() {
   local n="${1:-1}"
   [[ "$n" =~ ^[0-9]+$ ]] || { print -u2 "usage: up [levels]"; return 2; }
-  local target=".."
-  repeat "$n" target="$target/.."
+  local i target="."
+  for (( i = 0; i < n; i++ )); do target="$target/.."; done
   cd -- "$target"
 }
 

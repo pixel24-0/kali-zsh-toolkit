@@ -27,7 +27,7 @@ jobs:
       - name: Smoke-test install (real run, sandbox HOME)
         run: |
           mkdir -p /tmp/smokehome
-          HOME=/tmp/smokehome ./install.sh --profile full --theme kali-default --yes
+          HOME=/tmp/smokehome ./install.sh --profile full --theme kali-default
           HOME=/tmp/smokehome zsh -f -c 'source /tmp/smokehome/.zshrc; echo "theme=$ZSH_THEME"; mkcd /tmp/smoke/x/y && echo mkcd-ok'
           HOME=/tmp/smokehome ./uninstall.sh --yes
 
