@@ -35,6 +35,21 @@ fi
 export ZK_CACHE="${XDG_CACHE_HOME:-$HOME/.cache}/kali-zsh-toolkit"
 mkdir -p -- "$ZK_CACHE"
 
+# --- stock Kali rc plumbing (from Farbod's original zshrc) -------------------
+# chroot indicator used by the prompt
+if [[ -z "${debian_chroot:-}" && -r /etc/debian_chroot ]]; then
+  debian_chroot="$(cat /etc/debian_chroot)"
+fi
+
+# hide the EOL sign ('%') on wrapped lines
+PROMPT_EOL_MARK=""
+
+# Don't consider certain characters part of the word
+WORDCHARS='_-'
+
+# `time` output format
+TIMEFMT=$'\nreal\t%E\nuser\t%U\nsys\t%S\ncpu\t%P'
+
 # Optional user overrides applied before anything else
 [[ -r "$HOME/.zsh_profile" ]] && source "$HOME/.zsh_profile"
 

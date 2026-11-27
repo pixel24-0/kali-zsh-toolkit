@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # install.sh — install kali-zsh-toolkit for the current user
-#   ./install.sh                       standard profile, poison-tree theme
+#   ./install.sh                       standard profile, xxxtentacion theme
 #   ./install.sh --profile full        everything (Kali extras enabled)
 #   ./install.sh --theme kali-default  stock Kali look
 #   ./install.sh --dry-run             show the plan, change nothing
@@ -17,7 +17,7 @@
 set -u
 
 PROFILE="standard"
-THEME="poison-tree"
+THEME="xxxtentacion"
 DRYRUN=0
 SYMLINKS=1
 while [[ $# -gt 0 ]]; do
