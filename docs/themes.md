@@ -9,31 +9,51 @@ list-themes              # see what's installed, active one marked
 
 ---
 
-## poison-tree — the flagship
+## xxxtentacion — the flagship
 
-Two-line tree-shaped prompt. Toxic green identity, poison-purple frame, cyan path, live git segment (`(main ✗)` = dirty work tree), a red `✗ <exit-code>` marker after failed commands, a red `[ROOT]` badge in root sessions, and the clock on the right.
+Farbod's original theme, imported verbatim into the toolkit. Blood-red responsive tree banner (three sizes, picked from the terminal dimensions), the stock-Kali prompt repainted bold and blood-red, a **live VPN-aware IP segment** (`xip` toggles it), `st` for the system status, `xxx` for the tribute + hack cheat sheet + a random lyric, and matching syntax-highlight colours. `Ctrl+L` / `clear` re-renders the tree.
 
 ```text
-┌──(farbod@kali)──[~/projects/kali-lab]─(main ✗)─
-└──➜  ls -la
+┌──(farbod㉿kali)-[~/projects/kali-lab]─[tun0:10.8.0.2]
+└─$ ./scan.sh -t lab.local
 ```
 
-![poison-tree](screenshots/poison-tree.png)
+![xxxtentacion — themed prompt session](screenshots/xxxtentacion.png)
+
+The tribute banner and the cheat sheet (`xxx`):
+
+![xxxtentacion — tree, tribute and cheat sheet](screenshots/xxx-cmds.png)
+
+`S Y S T E M  S T A T U S` (`st`):
+
+![xxxtentacion — system status](screenshots/xxx-status.png)
+
+The tree banner on its own (rendered at startup):
+
+![xxxtentacion — tree banner](screenshots/xxx-banner.png)
+
+**Toggles:** `XXX_BANNER_OFF=1` · `XXX_BANNER_SIZE=s|m|l` · `XXX_BANNER_QUOTES=0` · `XXX_BANNER_CMDS=0` · `XXX_BANNER_WAN=1` · `XXX_PROMPT_IP=0`
 
 ## kali-default — the stock Kali look
 
-A faithful replica of the prompt Kali ships by default, so a fresh toolkit install doesn't feel foreign:
+The plain two-line Kali prompt, untouched: green frame, red username for root, `$` / `#`:
 
 ```text
-┌──(farbod@kali )─[~/projects/kali-lab]─(main)
+┌──(farbod@kali)-[~/projects/kali-lab]
 └─$
 ```
 
 ![kali-default](screenshots/kali-default.png)
 
+## poison-tree — toxic tree
+
+Two-line tree prompt in toxic green + poison purple, git segment, red failure marker, clock on the right.
+
+![poison-tree](screenshots/poison-tree.png)
+
 ## agnoster-lite — powerline feel, zero font patches
 
-Single line, classic `➜` separators, exit status and time on the right. Renders correctly on every terminal font.
+Single line, classic `➜` separators, exit status and time on the right.
 
 ![agnoster-lite](screenshots/agnoster-lite.png)
 
@@ -51,9 +71,9 @@ Timestamp and path on the first line, a `❯` on the second.
 
 ---
 
-## Real script previews
+## The scripts also run in colour
 
-The scripts also run in colour. `sysinfo` dashboard:
+`sysinfo` dashboard:
 
 ![sysinfo](screenshots/sysinfo.png)
 
