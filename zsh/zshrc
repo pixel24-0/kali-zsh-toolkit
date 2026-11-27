@@ -1,0 +1,36 @@
+# ~/.zshrc — kali-zsh-toolkit
+# https://github.com/pixel24-0/kali-zsh-toolkit
+#
+# This file works both from inside the repository and from the installer's
+# copy in ~/.config/kali-zsh-toolkit. Profiles control how much is loaded:
+#   ZSH_PROFILE=minimal | standard | full     (default: standard)
+#   ZSH_THEME=poison-tree | kali-default | agnoster-lite | minimal | dual-info
+
+# Locate the toolkit root from this file's own path (no hardcoded paths)
+ZSH_TOOLKIT_HOME="${ZSH_TOOLKIT_HOME:-"${${(%):-%x}:h:h}"}"
+export ZSH_TOOLKIT_HOME
+
+export ZSH_PROFILE="${ZSH_PROFILE:-standard}"
+
+# zk_profile_allows <minimal|standard|full> — gating helper for config files.
+# A profile loads its own features plus everything "below" it:
+#   minimal  → basics only
+#   standard → + aliases, helpers, completions
+#   full     → + Kali extras (spell-check, recon shortcuts, all colours)
+zk_profile_allows() {
+  case ",${ZSH_PROFILE:-standard}," in
+    *,full,*)     return 0 ;;
+    *,standard,*) [[ "$1" == "minimal" || "$1" == "standard" ]] && return 0 || return 1 ;;
+    *,minimal,*)  [[ "$1" == "minimal" ]] && return 0 || return 1 ;;
+    *)            return 0 ;;
+  esac
+}
+
+# Load the numbered config modules in order
+for zk_file in "$ZSH_TOOLKIT_HOME"/zsh/config/*.zsh(N); do
+  source "$zk_file"
+done
+unset zk_file
+
+# Anything personal (aliases, exports, secrets) goes here — never committed
+[[ -r "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"
