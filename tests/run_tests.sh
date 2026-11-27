@@ -97,7 +97,9 @@ EOF
       git -c user.name=t -c user.email=t@t commit -q --allow-empty -m init
       seg="$(zk_git_info)"
       [[ "$seg" == *main* || "$seg" == *master* ]] && echo gitinfo_ok
+      # the segment ignores untracked files by design — stage one instead
       touch dirty.txt
+      git add dirty.txt
       seg2="$(zk_git_info)"
       [[ "$seg2" == *"✗"* ]] && echo gitdirty_ok
     ' < /dev/null 2>/dev/null)"
